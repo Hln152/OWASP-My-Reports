@@ -10,7 +10,7 @@
 2. Відкрила завдання Hijack a Session у Webgoat.
 3. За допомогою Burp Suite переглянула HTTP запити та hijack\_cookie.
 
-&#x20;!\[Screenshot](screenshots/VirtualBox\_kali-linux-2026.3-virtualbox-amd64\_21\_12\_2026\_13\_33\_20.png%201.png)
+``!\[Screenshot](screenshots/VirtualBox\_kali-linux-2026.3-virtualbox-amd64\_21\_12\_2026\_13\_33\_20.png%201.png)``
 
 1. Повторила запити декілька ращів і записала отримані значення cookie в mousepad.
 2. !\[Screenshot](screenshots/VirtualBox\_kali-linux-2026.3-virtualbox-amd64\_21\_12\_2026\_13\_37\_41.png%202.png)
